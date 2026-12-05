@@ -35,7 +35,7 @@ export const GEO = { latitude: 19.1386728, longitude: 72.8425326 } as const;
 export const STUDIO_NAME = 'G3 Studio';
 export const TITLE = 'G3 Studio — photo and video studio for rent, Jogeshwari West';
 export const DESCRIPTION =
-  'A 1,600 sq ft photo and video studio in Jogeshwari West, Mumbai, set up and lit ' +
+  'A 1,200 sq ft photo and video studio in Jogeshwari West, Mumbai, set up and lit ' +
   'before you arrive. Bring your team, or just your product.';
 /** The picture Facebook, WhatsApp and Google show with a shared link: 1200 × 630. */
 export const SHARE_IMAGE = '/images/share.jpg';

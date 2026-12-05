@@ -110,7 +110,7 @@ export function Hero({ brochure }: { brochure: Brochure }) {
         {/* The client's two lines, broken where they broke them. */}
         <p className="lede">
           Photo &amp; Video Shooting in Mumbai? <br />
-          This 1,600 sq ft studio is all you need.
+          This 1,200 sq ft studio is all you need.
         </p>
         <div className="hero-acts">
           <BookingLink className="btn btn-hero">Check available slots</BookingLink>

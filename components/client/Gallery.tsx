@@ -223,7 +223,7 @@ export function Gallery() {
           </h1>
           <div className="g-intro-foot">
             <p className="g-lede">
-              Shoots, sets and the work behind them, all from our 1,600&nbsp;sq&nbsp;ft studio
+              Shoots, sets and the work behind them, all from our 1,200&nbsp;sq&nbsp;ft studio
               in Jogeshwari West.
             </p>
             <p className="g-scroll" aria-hidden="true">

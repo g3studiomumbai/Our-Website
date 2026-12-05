@@ -151,7 +151,7 @@ it was. In their order, the page is now:
 
 - **Hero** — matched to their page to the pixel at 1440: eyebrow "16 years ·
   1,000+ brands shot here", the headline in **Montserrat Bold** at −0.04em,
-  the lede "Photo & Video Shooting in Mumbai? / This 1,600 sq ft studio is all
+  the lede "Photo & Video Shooting in Mumbai? / This 1,200 sq ft studio is all
   you need." (broken where they broke it), and two buttons, **Check available
   slots** and an indigo-outlined **Get Brochure**. Under them, five of the
   studio's real shoots in lilac frames, the middle one large, standing on the

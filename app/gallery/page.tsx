@@ -5,7 +5,7 @@ import { SHARE_IMAGE, SHARE_IMAGE_ALT, STUDIO_NAME } from '@/lib/site';
 
 const TITLE = `Gallery — ${STUDIO_NAME}, Jogeshwari West`;
 const DESCRIPTION =
-  'Shoots, sets and the work behind them from G3 Studio, a 1,600 sq ft photo and video studio for rent in Jogeshwari West, Mumbai.';
+  'Shoots, sets and the work behind them from G3 Studio, a 1,200 sq ft photo and video studio for rent in Jogeshwari West, Mumbai.';
 
 export const metadata: Metadata = {
   title: TITLE,
